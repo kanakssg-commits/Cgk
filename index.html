@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Market Hub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">📈 <span>Stock Market Hub</span></div>
+    <nav id="nav">
+      <button data-view="home">🏠 <span>Αρχική</span></button>
+      <button data-view="projects">🗂️ <span>Projects</span></button>
+      <button data-view="tasks">✅ <span>Tasks</span></button>
+      <button data-view="notes">📝 <span>Σημειώσεις</span></button>
+    </nav>
+    <div class="side-foot">
+      <button class="ghost" data-action="export">⬇ Backup (JSON)</button>
+      <label class="ghost btn">⬆ Import<input type="file" id="import" accept="application/json" hidden></label>
+      <small id="saved">—</small>
+    </div>
+  </aside>
+  <main id="main"></main>
+</div>
+
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+<script src="app.js"></script>
+</body>
+</html>
